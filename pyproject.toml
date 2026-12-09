@@ -1,7 +1,7 @@
 [project]
-name = "call-transcriber"
+name = "meeting-transcribe-summarize"
 version = "0.1.0"
-description = "Локальная транскрипция созвонов с определением говорящих (WhisperX + pyannote)"
+description = "Локальная транскрипция созвонов с определением говорящих (WhisperX + pyannote) и саммари через Claude Code"
 requires-python = ">=3.12,<3.13"
 license = "MIT"
 dependencies = [
