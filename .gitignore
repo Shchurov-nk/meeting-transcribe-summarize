@@ -1,0 +1,14 @@
+# Белый список: игнорируем всё, кроме явно разрешённого.
+# Записи созвонов, транскрипты и саммари (calls/) в git не попадают.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/CLAUDE.md
+!/pyproject.toml
+!/uv.lock
+!/*.py
+!/record-call.sh
+!/.claude/
+/.claude/*
+!/.claude/skills/

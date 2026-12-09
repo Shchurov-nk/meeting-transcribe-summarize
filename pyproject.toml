@@ -1,0 +1,13 @@
+[project]
+name = "call-transcriber"
+version = "0.1.0"
+description = "Локальная транскрипция созвонов с определением говорящих (WhisperX + pyannote)"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+dependencies = [
+    "whisperx==3.8.6",
+    "imageio-ffmpeg",
+]
+
+[tool.uv]
+package = false
